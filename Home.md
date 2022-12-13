@@ -1,6 +1,4 @@
 #Well come to exploration lab
-#Assignment 2
-Sankeerna Teli
 |SI.no|Name|mbl.no|Branch|hobbies|Address|pic|
 |----|----|-----|------|-------|-------|-----|
 |1|Sankeerna|9964493211|E&E|Dancing|Jamakhandi|![1670678864605.jpg](https://user-images.githubusercontent.com/120156559/206857573-96bc195e-26c8-4db7-99c0-b7634b40ddd6.jpg)
